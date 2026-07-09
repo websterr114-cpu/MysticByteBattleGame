@@ -1,0 +1,16 @@
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\bin\Debug\net9.0-windows\MysticByteBattleGame.exe
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\bin\Debug\net9.0-windows\MysticByteBattleGame.deps.json
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\bin\Debug\net9.0-windows\MysticByteBattleGame.runtimeconfig.json
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\bin\Debug\net9.0-windows\MysticByteBattleGame.dll
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\bin\Debug\net9.0-windows\MysticByteBattleGame.pdb
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.AssemblyInfo.cs
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.dll
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\refint\MysticByteBattleGame.dll
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.pdb
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.genruntimeconfig.cache
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\ref\MysticByteBattleGame.dll
+C:\Users\Admin\source\repos\MysticByteBattleGame\MysticByteBattleGame\obj\Debug\net9.0-windows\MysticByteBattleGame.UI.MainForm.resources

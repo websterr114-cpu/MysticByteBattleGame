@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MysticByteBattleGame", "MysticByteBattleGame\MysticByteBattleGame.csproj", "{456A5B36-1D35-4F53-8349-9F2D4B92AA8B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{456A5B36-1D35-4F53-8349-9F2D4B92AA8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{456A5B36-1D35-4F53-8349-9F2D4B92AA8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{456A5B36-1D35-4F53-8349-9F2D4B92AA8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{456A5B36-1D35-4F53-8349-9F2D4B92AA8B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {102030B9-A16D-4B7A-B8F1-5C5CEF5E535B}
+	EndGlobalSection
+EndGlobal
